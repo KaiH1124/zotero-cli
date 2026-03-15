@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zotero-cli"
+version = "1.0.0"
+description = "Zotero CLI — manage your Zotero library from the command line"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "click>=8.0.0",
+    "prompt-toolkit>=3.0.0",
+    "pyzotero>=1.5.0",
+    "bibtexparser>=1.4.0",
+    "pypdf>=3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-mock>=3.0",
+]
+
+[project.scripts]
+zotero = "zotero.cli:main_entry"
+
+[project.urls]
+Repository = "https://github.com/kanxuanhe/zotero-cli"
+
+[tool.hatch.build.targets.wheel]
+packages = ["zotero"]
+
+[tool.hatch.build.targets.sdist]
+include = ["zotero/", "README.md"]
