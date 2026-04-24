@@ -2,7 +2,9 @@
 
 > A full-featured command-line interface for your Zotero library — built for researchers, developers, and AI agents.
 
-Search, write, export, import, and read PDFs from the terminal. Every command outputs clean JSON, making `zotero-cli` a natural tool for AI agents (Claude, Codex, GPT, etc.) to manage your reference library programmatically. Built on [pyzotero](https://github.com/urschrei/pyzotero), the official Python client for the Zotero Web API.
+Search, write, export, import, and read PDFs from the terminal. Every command outputs clean JSON, making `zotero-cli` a natural tool for AI agents platforms (Claude Code, Codex, OpenClaw, etc.) to manage your reference library programmatically. 
+
+Built on [pyzotero](https://github.com/urschrei/pyzotero), the official Python client for the Zotero Web API, using the [**CLI-Anything**](https://github.com/HKUDS/CLI-Anything) plugin.
 
 **→ For AI agents:** copy [`SKILL.md`](./SKILL.md) to your coding agent's skills directory to give it native Zotero support.
 
@@ -164,9 +166,3 @@ cp SKILL.md ~/.claude/skills/zotero/SKILL.md
 **Cursor / Windsurf / other agents** — place `SKILL.md` in the `.cursor/skills/` or equivalent directory your agent loads at startup. Refer to your agent's documentation for the exact path.
 
 Once installed, the agent will automatically invoke `zotero` commands whenever you ask about your reference library, PDF content, BibTeX export, or citation management. See [`SKILL.md`](./SKILL.md) for the full command reference.
-
----
-
-## Acknowledgements
-
-Built using the [**CLI-Anything**](https://github.com/HKUDS/CLI-Anything) Claude Code plugin — a methodology for building stateful CLI harnesses for any application.
